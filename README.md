@@ -11,7 +11,7 @@ Dos jugadores se turnan frente a una fila de monedas con puntajes visibles. En c
 
 ## Estructura del repositorio
 ```text
-JuegoOptimoPorTurnos/
+EstrategiaOptimaJuegoPorTurnos/
 ├── Pseint/
 │   ├── 01_juego_fuerza_bruta.psc
 │   └── 02_juego_prog_dinamica.psc
@@ -46,7 +46,8 @@ Abrir `01_juego_fuerza_bruta.psc` o `02_juego_prog_dinamica.psc` en PSeInt (comp
 | Escenario 3 (Grande) | 24 | 358 | 5,592,405 | 300 | 99.99% menos (18,641×) |
 
 ## Integrantes
-- [Nombre y Apellido 1]
-- [Nombre y Apellido 2]
-- [Nombre y Apellido 3]
-- [Nombre y Apellido 4]
+- Carlos Andre Alcantara Quispe
+- Cesar Alonso Arredondo Pachas
+- Jesus Edward Albino Chauca Vega
+- Jheyson Fernando Calderon Alcantara
+
